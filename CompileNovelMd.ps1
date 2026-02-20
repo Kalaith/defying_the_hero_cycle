@@ -1,6 +1,6 @@
 param(
     [string]$DraftsPath = ".\Manuscript\Novel\Drafts",
-    [string]$OutputPath = ".\Manuscript\Novel\Compiled\Ascension - Compiled Draft.md",
+    [string]$OutputPath = ".\Manuscript\Novel\Compiled\Defying the Hero Cycle - Compiled Draft.md",
     [switch]$IncludePrequel
 )
 
